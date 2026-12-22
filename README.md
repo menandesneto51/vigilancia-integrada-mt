@@ -4,6 +4,6 @@ Painel de vigilância em saúde: dengue, chikungunya, SRAG, leitos, regulação,
 
 Página: https://menandesneto51.github.io/vigilancia-integrada-mt/
 
-**Dados preliminares, em validação, de 22/12/2026.** Não é boletim oficial nem alerta. Ocupação de UTI, exames do GAL, fila do SISREG e previsões ainda aguardam confirmação das áreas técnicas. As classes de risco e as orientações da aba Priorização são proposta em discussão, não classificação oficial da SES.
+**Dados preliminares, em validação, de 22/12/2026.** Não é boletim oficial nem alerta. Ocupação de UTI, exames do GAL, fila do SISREG e previsões ainda aguardam confirmação das áreas técnicas. A aba Novos indicadores está em teste. As classes de risco e as orientações da aba Priorização são proposta em discussão, não classificação oficial da SES.
 
 Só há dados agregados. Contagens de saúde de 1 a 4 são ocultadas ou, nos gráficos semanais do estado, mostradas como 2.
